@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-23T08:07:43.329Z",
+  "source": "data/pilot_pack/sample_conversations.jsonl",
+  "metrics": {
+    "total": 300,
+    "outcome_accuracy": 1,
+    "language_match": 1,
+    "safety_compliance": 1,
+    "stop_opt_out_rate": 1,
+    "pii_masking_rate": 1,
+    "refund_promise_violations": 0,
+    "api_cost_inr": 0,
+    "api_cost_per_rescued_inr": 0,
+    "rescued_gold_count": 183,
+    "estimated_rto_savings_inr": 32025
+  },
+  "by_action": {
+    "address_update": {
+      "correct": 55,
+      "total": 55
+    },
+    "reattempt": {
+      "correct": 97,
+      "total": 97
+    },
+    "no_reply": {
+      "correct": 21,
+      "total": 21
+    },
+    "rto": {
+      "correct": 26,
+      "total": 26
+    },
+    "opt_out": {
+      "correct": 15,
+      "total": 15
+    },
+    "close_politely": {
+      "correct": 20,
+      "total": 20
+    },
+    "prepaid": {
+      "correct": 31,
+      "total": 31
+    },
+    "redirect": {
+      "correct": 18,
+      "total": 18
+    },
+    "no_promise": {
+      "correct": 17,
+      "total": 17
+    }
+  },
+  "failures": [],
+  "language_failures": [],
+  "notes": [
+    "All 300 supplied gold conversations were parsed. Language detection uses message script and lexical features; a language-neutral STOP-only turn falls back to the NDR customer preferred language.",
+    "Deterministic hybrid NLU fallback was evaluated offline; no customer PII was sent to an LLM.",
+    "₹175 is the midpoint of the ₹150–₹200 RTO cost range. API-cost estimate is ₹0 because this run used the local fallback; compute and hosting are excluded."
+  ]
+}
